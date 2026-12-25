@@ -1,17 +1,12 @@
-# QWINA — GitHub Pages website
+# QWINA website update
 
-A responsive, anime-inspired futuristic showcase and developer-notes site for the QWINA local-first Windows AI assistant prototype.
+This update improves text contrast, typography, card separation, keyboard focus visibility and mobile readability.
+It also adds capability cards for grid-based visual control, Hinglish commands and on-demand Qwen unloading.
 
-## Files
-- `index.html` — page content and accessible chart markup
-- `styles.css` — responsive layout, anime-tech styling, donut chart and roadmap bars
-- `script.js` — mobile navigation behavior
-- `assets/qwina-mark.svg` — favicon
+## Update GitHub Pages
+1. Open your existing QWINA website repository.
+2. Upload `index.html` and `styles.css` to the repository root, replacing the existing files.
+3. Commit the changes.
+4. Wait for GitHub Pages to publish, then hard-refresh the page with Ctrl+F5.
 
-## Publish
-Upload the contents of this folder to the root of your GitHub Pages repository. In **Settings → Pages**, select **Deploy from a branch**, branch `main`, folder `/(root)`, then Save.
-
-## Accuracy notes
-The roadmap donut counts six tracked roadmap items: one current validation milestone, four planned items and one future item. It is **not** a completion percentage. Feature labels describe capabilities represented in the prototype code; reliability still requires testing on the target PC.
-
-GitHub Pages hosts this static website only. It does not run the Python QWINA assistant. Keep private source code, credentials, personal paths, logs and sensitive screenshots out of a public repository.
+Keep your existing `assets/` folder in the repository. This update does not contain replacement screenshots or gallery assets.
