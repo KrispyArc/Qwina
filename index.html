@@ -18,7 +18,7 @@
     <a class="brand" href="#home" aria-label="QWINA home"><span class="brand-mark">Q</span><span>QWINA<span class="brand-dot">✦</span></span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#roadmap">Roadmap</a><a href="#docs">Docs</a>
+      <a href="#about">About</a><a href="#features">Features</a><a href="#architecture">Architecture</a><a href="#insights">Insights</a><a href="#roadmap">Roadmap</a><a href="#docs">Docs</a>
     </nav>
     <a class="nav-cta" href="#status">Project status <span>↗</span></a>
   </header>
@@ -26,7 +26,7 @@
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> LOCAL-FIRST AI · VOICE · VISION · AUTOMATION</div>
+        <div class="eyebrow"><span class="pulse"></span> LOCAL-FIRST AI · VOICE · VISION · AUTOMATION</div><div class="hero-kana">未来を、コードに。</div>
         <h1>Your AI.<br><span class="gradient-text">Your PC.</span><br>Your Rules.</h1>
         <p class="hero-lede">More than a chatbot. QWINA is a personal AI desktop operator being built to understand voice commands, interpret the screen and carry out useful Windows workflows.</p>
         <div class="hero-actions">
@@ -49,7 +49,7 @@
           <div class="developer-silhouette"><div class="dev-head"></div><div class="dev-hair"></div><div class="dev-body"></div></div>
         </div>
         <div class="holo-card holo-bottom"><span class="mini-label">CORE PIPELINE</span><div class="pipeline-mini"><b>VOICE</b><span>→</span><b>QWEN</b><span>→</span><b>ACTION</b></div><small>Local-first · Human-controlled</small></div>
-        <div class="art-caption">AN AI THAT DOES MORE THAN ANSWER.</div>
+        <div class="art-caption">AN AI THAT DOES MORE THAN ANSWER.</div><div class="manga-stamp">UNIT 01 <span>QWINA</span></div><div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
       </div>
     </section>
 
@@ -88,8 +88,34 @@
       <p class="fine-print">Progress indicators describe implementation state, not a benchmark against commercial products. Update this section after testing on the actual machine.</p>
     </section>
 
+    <section class="section-wrap section-block insights-section" id="insights">
+      <div class="section-heading"><div><span class="section-kicker">03 / PROJECT TELEMETRY</span><h2>The build, <span class="gradient-text">at a glance.</span></h2></div><p>A transparent snapshot of the current roadmap. These charts count work items; they do not claim a completion percentage or measured performance.</p></div>
+      <div class="insights-grid">
+        <article class="glass-card chart-card">
+          <div class="chart-title"><div><span class="section-kicker">ROADMAP INVENTORY</span><h3>Milestone status</h3></div><span class="chart-live"><i></i> LIVE PROJECT NOTES</span></div>
+          <div class="donut-layout">
+            <div class="roadmap-donut" role="img" aria-label="Six roadmap milestones: one in validation, four planned, and one future item"><div class="donut-center"><strong>06</strong><small>ROADMAP<br>ITEMS</small></div></div>
+            <div class="chart-legend"><div><i class="legend-current"></i><span>Current validation</span><b>1</b></div><div><i class="legend-planned"></i><span>Planned</span><b>4</b></div><div><i class="legend-future"></i><span>Future</span><b>1</b></div></div>
+          </div>
+          <p class="chart-footnote">One active validation milestone, four planned milestones and one future exploration item.</p>
+        </article>
+        <article class="glass-card chart-card milestone-card">
+          <div class="chart-title"><div><span class="section-kicker">WORK QUEUE</span><h3>What comes next</h3></div><span class="queue-count">06 <small>TRACKED</small></span></div>
+          <p class="bar-explainer">Status bands only — not task-completion percentages.</p><div class="milestone-bars">
+            <div class="milestone-bar"><div><span>PC validation</span><b>NOW</b></div><div class="bar-track"><i class="bar-now"></i></div></div>
+            <div class="milestone-bar"><div><span>Wake word</span><b>PLANNED</b></div><div class="bar-track"><i class="bar-plan"></i></div></div>
+            <div class="milestone-bar"><div><span>Unified model pipeline</span><b>PLANNED</b></div><div class="bar-track"><i class="bar-plan"></i></div></div>
+            <div class="milestone-bar"><div><span>Action protocol</span><b>PLANNED</b></div><div class="bar-track"><i class="bar-plan"></i></div></div>
+            <div class="milestone-bar"><div><span>Latency & reliability</span><b>PLANNED</b></div><div class="bar-track"><i class="bar-plan"></i></div></div>
+            <div class="milestone-bar"><div><span>Memory & remote access</span><b>FUTURE</b></div><div class="bar-track"><i class="bar-future"></i></div></div>
+          </div>
+        </article>
+      </div>
+      <div class="telemetry-note"><span>✦</span><p><b>Honest progress rule:</b> code presence, PC validation and future plans are tracked separately. No fake percentage bars, benchmark scores or feature-parity claims.</p></div>
+    </section>
+
     <section class="section-wrap section-block" id="features">
-      <div class="section-heading"><div><span class="section-kicker">03 / CAPABILITIES</span><h2>Built to <span class="gradient-text">take action.</span></h2></div><p>These are capabilities represented in the current prototype code. Their reliability and edge cases remain under evaluation.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">04 / CAPABILITIES</span><h2>Built to <span class="gradient-text">take action.</span></h2></div><p>These are capabilities represented in the current prototype code. Their reliability and edge cases remain under evaluation.</p></div>
       <div class="feature-grid">
         <article class="glass-card feature-card"><span class="feature-icon">⌁</span><h3>Voice commands</h3><p>Right-Shift push-to-talk with Faster-Whisper speech recognition.</p><span class="feature-tag implemented">IN CODE</span></article>
         <article class="glass-card feature-card"><span class="feature-icon">◉</span><h3>Screen understanding</h3><p>UI Automation with screenshot-based vision fallback for visual interaction.</p><span class="feature-tag implemented">IN CODE</span></article>
@@ -101,7 +127,7 @@
     </section>
 
     <section class="section-wrap section-block" id="architecture">
-      <div class="section-heading"><div><span class="section-kicker">04 / SYSTEM DESIGN</span><h2>How the <span class="gradient-text">pipeline works.</span></h2></div><p>The intended architecture prioritizes direct, deterministic actions before visual fallbacks.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">05 / SYSTEM DESIGN</span><h2>How the <span class="gradient-text">pipeline works.</span></h2></div><p>The intended architecture prioritizes direct, deterministic actions before visual fallbacks.</p></div>
       <div class="architecture glass-card">
         <div class="architecture-flow">
           <div class="flow-node"><span>01</span><b>Push-to-talk</b><small>Right Shift</small></div><i>↓</i>
@@ -119,7 +145,7 @@
     </section>
 
     <section class="section-wrap section-block" id="roadmap">
-      <div class="section-heading"><div><span class="section-kicker">05 / WHAT'S NEXT</span><h2>The <span class="gradient-text">roadmap.</span></h2></div><p>Planned work is clearly separated from capabilities already represented in the code.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">06 / WHAT'S NEXT</span><h2>The <span class="gradient-text">roadmap.</span></h2></div><p>Planned work is clearly separated from capabilities already represented in the code.</p></div>
       <div class="roadmap">
         <article class="roadmap-item current"><div class="roadmap-marker">01</div><div class="roadmap-content glass-card"><div class="roadmap-head"><h3>Performance cleanup</h3><span class="feature-tag pending-tag">PC VALIDATION PENDING</span></div><p>Test Phase 1 fixes, check chat matching, transcription quality, timing and regressions.</p></div></article>
         <article class="roadmap-item"><div class="roadmap-marker">02</div><div class="roadmap-content glass-card"><div class="roadmap-head"><h3>Custom “Hey Qwina” wake word</h3><span class="feature-tag planned">PLANNED</span></div><p>Explore a lightweight wake-word system with false-activation testing. Right-Shift remains the fallback.</p></div></article>
@@ -131,7 +157,7 @@
     </section>
 
     <section class="section-wrap section-block" id="stack">
-      <div class="section-heading"><div><span class="section-kicker">06 / TECHNOLOGY</span><h2>The <span class="gradient-text">toolkit.</span></h2></div><p>Current project technologies and the local runtime environment.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">07 / TECHNOLOGY</span><h2>The <span class="gradient-text">toolkit.</span></h2></div><p>Current project technologies and the local runtime environment.</p></div>
       <div class="stack-grid">
         <div class="glass-card stack-item"><span class="stack-logo python">Py</span><div><b>Python</b><small>Core application & automation</small></div></div>
         <div class="glass-card stack-item"><span class="stack-logo ollama">◉</span><div><b>Ollama</b><small>Local model runtime</small></div></div>
@@ -142,7 +168,7 @@
     </section>
 
     <section class="section-wrap section-block" id="docs">
-      <div class="section-heading"><div><span class="section-kicker">07 / DEVELOPER NOTES</span><h2>Build notes & <span class="gradient-text">documentation.</span></h2></div><p>A starting point for contributors, testers and anyone curious about the engineering.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">08 / DEVELOPER NOTES</span><h2>Build notes & <span class="gradient-text">documentation.</span></h2></div><p>A starting point for contributors, testers and anyone curious about the engineering.</p></div>
       <div class="docs-grid">
         <article class="glass-card docs-card"><span class="docs-number">A / SETUP</span><h3>Environment</h3><p>QWINA is developed for Windows with Python, Ollama and locally hosted models. Exact package versions and installation commands should be documented from the current working environment before publishing.</p><a href="README.md">Read repository README ↗</a></article>
         <article class="glass-card docs-card"><span class="docs-number">B / TESTING</span><h3>Validation checklist</h3><ul class="simple-list"><li>Refresh WhatsApp chat cache after list changes.</li><li>Confirm cached paths avoid screenshots.</li><li>Test exact and similar chat names.</li><li>Test ordinal chat selection.</li><li>Test short, long and quiet voice commands.</li><li>Check partial/final transcription does not duplicate actions.</li><li>Run existing Spotify, browser and desktop regressions.</li></ul></article>
@@ -151,7 +177,7 @@
     </section>
 
     <section class="section-wrap section-block gallery-section" id="gallery">
-      <div class="section-heading"><div><span class="section-kicker">08 / PROJECT GALLERY</span><h2>Inside the <span class="gradient-text">workbench.</span></h2></div><p>Add real screenshots and short demo clips here as the project becomes testable and shareable.</p></div>
+      <div class="section-heading"><div><span class="section-kicker">09 / PROJECT GALLERY</span><h2>Inside the <span class="gradient-text">workbench.</span></h2></div><p>Add real screenshots and short demo clips here as the project becomes testable and shareable.</p></div>
       <div class="gallery-grid">
         <div class="gallery-placeholder gallery-large"><div class="gallery-cross">＋</div><b>QWINA desktop demo</b><small>Replace with assets/qwina-demo.png</small></div>
         <div class="gallery-placeholder"><div class="gallery-cross">＋</div><b>Voice interaction</b><small>Replace with assets/voice-demo.png</small></div>
@@ -167,7 +193,7 @@
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">Q</span><span>QWINA<span class="brand-dot">✦</span></span></a><span>Built one phase at a time.</span><span class="footer-note">Independent personal project · Not affiliated with model vendors.</span></footer>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">Q</span><span>QWINA<span class="brand-dot">✦</span></span></a><span>Built one phase at a time · <b class="creator-mark">KRISPYARC</b></span><span class="footer-note">Independent personal project · Not affiliated with model vendors.</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
