@@ -394,25 +394,20 @@ The project is actively evolving. Features, architecture and roadmap statuses ma
 
 ## 🔐 License & Intellectual Property
 
-QWINA is a proprietary project maintained under an All Rights Reserved policy.
+QWINA is an independently developed project owned by KrispyArc.
 
-The original QWINA source code, project documentation, website content, branding and visual assets are protected by applicable intellectual property laws.
+The original QWINA source code, core architecture, branding, documentation and visual assets remain the intellectual property of the project owner.
 
-Viewing the public repository does not grant permission to copy, modify, redistribute or commercially exploit the project's original materials.
+QWINA is designed with future user customization in mind. Users will be able to create, edit, save and manage their own workflows, automation routines, playlists and configuration settings through the planned Workflow Studio GUI.
 
-Third-party dependencies and external tools remain subject to their respective licenses.
+User-created configurations and workflows are intended to be customizable without requiring modifications to QWINA's core source code.
 
-For licensing or collaboration inquiries, please contact the project owner.
+Permission to customize QWINA through its supported interfaces does not automatically grant permission to redistribute, rebrand, commercially exploit or claim ownership of the original QWINA software.
 
-**License:** Proprietary — All Rights Reserved.
+Third-party libraries, models and dependencies remain subject to their respective licenses.
 
----
-
+**License:** Proprietary — All Rights Reserved, with planned user-level customization support.
 <p align="center">
   <strong>QWINA ✦</strong><br/>
   Your AI. Your PC. Your Rules.
-</p>
-
-<p align="center">
-  <em>Built to make desktop interaction smarter.</em>
 </p>
