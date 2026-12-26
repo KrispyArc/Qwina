@@ -1,6 +1,6 @@
 QWINA — PROPRIETARY SOFTWARE LICENSE
 
-Copyright (c) 2026 [YOUR LEGAL NAME / COPYRIGHT OWNER]
+Copyright (c) 2026 KrispyArc
 All Rights Reserved.
 
 QWINA, including its original source code, software architecture documentation, website content, visual assets, branding materials, graphics and associated project materials, is proprietary work.
