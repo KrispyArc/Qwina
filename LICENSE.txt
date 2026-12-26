@@ -1,27 +1,49 @@
 QWINA — PROPRIETARY SOFTWARE LICENSE
 
-Copyright (c) 2026 KrispyArc
+Copyright (c) 2026 [KrispyArc]
 All Rights Reserved.
 
-QWINA, including its original source code, software architecture documentation, website content, visual assets, branding materials, graphics and associated project materials, is proprietary work.
+Project: QWINA
+Brand: KrispyArc
+
+### 1. Ownership
+
+QWINA, including its original source code, core architecture, software implementation, internal logic, documentation, website content, visual assets, branding materials, graphics and associated project materials, is proprietary intellectual property of the copyright owner.
+
+### 2. Restrictions
 
 Unless explicitly authorized in writing by the copyright owner, no person or organization is permitted to:
 
-1. Copy, reproduce or redistribute this project's source code.
-2. Modify, publish or distribute derivative versions of the software.
-3. Repackage, sell, sublicense or commercially exploit the project.
-4. Use the QWINA name, logo, branding or original visual assets in another product or service.
-5. Claim authorship or ownership of the original QWINA project or its materials.
+1. Copy, reproduce or redistribute QWINA's proprietary source code.
+2. Modify, publish or distribute derivative versions of QWINA's proprietary software.
+3. Repackage, sell, sublicense or commercially exploit QWINA or its proprietary components.
+4. Use the QWINA name, logo, branding or original visual assets in another product or service without permission.
+5. Claim authorship or ownership of the original QWINA project or its proprietary materials.
+6. Reverse engineer, decompile or disassemble the software, except where such restrictions are prohibited by applicable law.
 
-Viewing this public repository does not grant permission to reuse, redistribute, modify or commercially exploit its contents.
+### 3. User Customization
+
+QWINA is designed to support user-level customization through its graphical interface and officially supported configuration tools.
+
+Users may create, edit, save, import, export and manage their own workflows, automation routines, playlist presets, application settings and other supported configurations.
+
+These customization permissions do not grant ownership of, or permission to redistribute, modify or commercially exploit QWINA's proprietary core source code.
+
+### 4. Repository Access
+
+Viewing a public repository does not grant permission to reuse, redistribute, modify or commercially exploit QWINA's proprietary materials.
 
 No license or other rights are granted except where required by applicable law or explicitly authorized in writing by the copyright owner.
 
-Third-party libraries, dependencies, models and other external materials remain subject to their respective owners' licenses and terms.
+### 5. Third-Party Components
 
-For licensing, collaboration or commercial permission, contact:
+Third-party libraries, dependencies, models, tools and external materials remain subject to their respective owners' licenses and terms.
 
-[YOUR CONTACT EMAIL]
+### 6. Permissions and Contact
+
+For licensing, collaboration, commercial permissions or other inquiries, contact:
+
+[COPYRIGHT OWNER CONTACT EMAIL]
 
 Project: QWINA
 Brand: KrispyArc
