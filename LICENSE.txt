@@ -1,0 +1,29 @@
+QWINA — PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 [YOUR LEGAL NAME / COPYRIGHT OWNER]
+All Rights Reserved.
+
+QWINA, including its original source code, software architecture documentation, website content, visual assets, branding materials, graphics and associated project materials, is proprietary work.
+
+Unless explicitly authorized in writing by the copyright owner, no person or organization is permitted to:
+
+1. Copy, reproduce or redistribute this project's source code.
+2. Modify, publish or distribute derivative versions of the software.
+3. Repackage, sell, sublicense or commercially exploit the project.
+4. Use the QWINA name, logo, branding or original visual assets in another product or service.
+5. Claim authorship or ownership of the original QWINA project or its materials.
+
+Viewing this public repository does not grant permission to reuse, redistribute, modify or commercially exploit its contents.
+
+No license or other rights are granted except where required by applicable law or explicitly authorized in writing by the copyright owner.
+
+Third-party libraries, dependencies, models and other external materials remain subject to their respective owners' licenses and terms.
+
+For licensing, collaboration or commercial permission, contact:
+
+[YOUR CONTACT EMAIL]
+
+Project: QWINA
+Brand: KrispyArc
+
+All Rights Reserved.

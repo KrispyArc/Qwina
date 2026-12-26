@@ -1,12 +1,16 @@
 # ✦ QWINA — Your AI. Your PC. Your Rules.
 
 <p align="center">
-  **A Local-First AI Desktop Automation Platform**  
-  Voice • Vision • Direct Execution • Custom Workflows
+
+**A Local-First AI Desktop Automation Platform**  
+Voice • Vision • Direct Execution • Custom Workflows
+
 </p>
 
 <p align="center">
-  *More than an AI assistant. A customizable command system for your Windows PC.*
+
+*More than an AI assistant. A customizable command system for your Windows PC.*
+
 </p>
 
 ---
@@ -349,11 +353,66 @@ No artificial completion percentages are used.
 
 ---
 
+## 🔐 License & Intellectual Property
+
+**QWINA is a proprietary project maintained under an All Rights Reserved policy.**
+
+The original QWINA source code, project documentation, website content, branding and visual assets are protected by applicable intellectual property laws.
+
+Viewing the public repository does not grant permission to copy, modify, redistribute or commercially exploit the project's original materials.
+
+Third-party dependencies, libraries, models and external tools remain subject to their respective licenses and terms.
+
+For licensing, collaboration or commercial permission, please contact the project owner.
+
+**License:** Proprietary — All Rights Reserved.
+
+---
+
+<p align="center">
+
+**QWINA ✦**  
+Your AI. Your PC. Your Rules.
+
+</p>
+
+<p align="center">
+
+*Local-first intelligence. Custom automation. Your own workflow.*
+
+</p>
+
+---
+
+## 👨‍💻 Development
+
+QWINA is an independent development project focused on exploring local AI, voice interfaces, vision and desktop automation.
+
+The project is actively evolving. Features, architecture and roadmap statuses may change as development and testing progress.
+
+---
+
+## 🔐 License & Intellectual Property
+
+QWINA is a proprietary project maintained under an All Rights Reserved policy.
+
+The original QWINA source code, project documentation, website content, branding and visual assets are protected by applicable intellectual property laws.
+
+Viewing the public repository does not grant permission to copy, modify, redistribute or commercially exploit the project's original materials.
+
+Third-party dependencies and external tools remain subject to their respective licenses.
+
+For licensing or collaboration inquiries, please contact the project owner.
+
+**License:** Proprietary — All Rights Reserved.
+
+---
+
 <p align="center">
   <strong>QWINA ✦</strong><br/>
   Your AI. Your PC. Your Rules.
 </p>
 
 <p align="center">
-  <em>Local-first intelligence. Custom automation. Your own workflow.</em>
+  <em>Built to make desktop interaction smarter.</em>
 </p>
