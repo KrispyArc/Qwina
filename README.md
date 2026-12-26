@@ -353,19 +353,19 @@ The project is actively evolving. Features, architecture and roadmap statuses ma
 
 ## 🔐 License & Intellectual Property
 
-QWINA is an independently developed project owned by KrispyArc.
+QWINA is a proprietary, closed-source software project developed and owned by KrispyArc.
 
-The original QWINA source code, core architecture, branding, documentation and visual assets remain the intellectual property of the project owner.
+The original source code, core architecture, internal implementation, branding and visual assets remain proprietary intellectual property.
 
-QWINA is designed with future user customization in mind. Users will be able to create, edit, save and manage their own workflows, automation routines, playlists and configuration settings through the planned Workflow Studio GUI.
+QWINA is designed to provide extensive user-level customization through its graphical interface, including workflows, automation routines, playlist presets, application settings and user configurations.
 
-User-created configurations and workflows are intended to be customizable without requiring modifications to QWINA's core source code.
+Users will be able to personalize and extend their QWINA experience through supported customization tools without requiring access to the proprietary source code.
 
-Permission to customize QWINA through its supported interfaces does not automatically grant permission to redistribute, rebrand, commercially exploit or claim ownership of the original QWINA software.
+Access to QWINA's customization features does not grant permission to extract, reproduce, redistribute, reverse engineer where legally restricted, or commercially exploit its proprietary implementation.
 
-Third-party libraries, models and dependencies remain subject to their respective licenses.
+Third-party components remain subject to their respective licenses.
 
-**License:** Proprietary — All Rights Reserved, with planned user-level customization support.
+**License:** Proprietary — All Rights Reserved.
 <p align="center">
   <strong>QWINA ✦</strong><br/>
   Your AI. Your PC. Your Rules.
